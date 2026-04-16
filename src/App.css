@@ -1,0 +1,61 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+.main-title {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.status {
+  margin-bottom: 20px;
+}
+
+.winner-msg {
+  color: #28a745;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 8px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background: #ffffff;
+  border: 2px solid #444;
+  border-radius: 8px;
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.square:hover {
+  background: #eee;
+}
+
+.reset-button {
+  margin-top: 30px;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  background-color: #0056b3;
+}
